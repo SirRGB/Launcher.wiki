@@ -1,1 +1,1 @@
-`<small>**Launcher** by SirRGB and itsragedev</small>`
+**Launcher** by SirRGB and itsragedev
